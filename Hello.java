@@ -1,0 +1,16 @@
+// EDU/LIS/24/156
+// SALISU IDRIS HARUNA
+//computing and Information System
+
+/*
+ * Hello.java
+ * 
+ * A simple Java program that prints "Hello, World!" to the console.
+ */
+
+
+public class Hello {
+	public static void main(String[] args) {
+		System.out.println("Hello, World!");
+	}
+}
